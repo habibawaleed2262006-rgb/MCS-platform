@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المنصة الذكية - كلية العلوم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="footer.css" />
+</head>
+<body>
+
+  <!-- ===== LOGIN REQUIRED BANNER ===== -->
+  <div class="login-toast" id="loginToast">
+    يجب تسجيل الدخول أولاً للوصول إلى محتوى المنصة
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="mainNav">
+    <div class="nav-container">
+      <div class="brand">
+        <span class="brand-icon">🎓</span>
+        <span class="brand-text">المنصة الذكية - كلية العلوم</span>
+      </div>
+      <nav class="nav-links">
+        <a class="nav-link active" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="advantages.html">المميزات</a>
+        <a class="nav-link" href="dashboard.html">الأقسام</a>
+        <a class="nav-link" href="contact.html">شاركنا</a>
+      </nav>
+
+      <!-- Guest Actions -->
+      <div class="nav-actions" id="guestActions">
+        <a class="btn btn-outline" href="login/index.php">تسجيل الدخول</a>
+        <a class="btn btn-solid"   href="register/index.php">إنشاء حساب</a>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+
+      <!-- User Actions -->
+      <div class="nav-actions" id="userActions" style="display:none;">
+        <div class="nav-user-wrap">
+          <div class="nav-user-avatar" id="navUserAvatar" title="الملف الشخصي">م</div>
+          <div class="nav-user-tooltip">
+            <span class="nav-user-name"></span>
+            <span class="nav-user-role"></span>
+          </div>
+        </div>
+        <a class="nav-logout-btn" href="auth/logout.php">
+          <svg viewBox="0 0 24 24" fill="none" width="16" height="16">
+            <path d="M9 21H5C4.5 21 4 20.8 3.6 20.4C3.2 20 3 19.5 3 19V5C3 4.5 3.2 4 3.6 3.6C4 3.2 4.5 3 5 3H9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M16 17L21 12L16 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 12H9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          تسجيل الخروج
+        </a>
+        <button class="menu-btn" id="menuBtn2">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html"      class="mobile-link">الرئيسية</a>
+      <a href="advantages.html"   class="mobile-link">المميزات</a>
+      <a href="dashboard.html"  class="mobile-link">الأقسام</a>
+      <a href="contact.html"    class="mobile-link">اتصل بنا</a>
+      <div class="mobile-actions">
+        <a class="btn btn-outline w-100" href="login/index.php">تسجيل الدخول</a>
+        <a class="btn btn-solid w-100"   href="register/index.php">إنشاء حساب</a>
+      </div>
+      <div class="mobile-actions">
+        <a class="btn btn-outline w-100" href="auth/logout.php">تسجيل الخروج</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HOME CONTENT ===== -->
+  <main class="hero">
+    <div class="hero-bg"></div>
+    <section class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          <span class="highlight">المنصة الذكية المتكاملة</span><br />
+          لكلية العلوم شعبة الرياضيات وعلوم الحاسب
+        </h1>
+        <p class="hero-subtitle">
+          المنصة الذكية هي منصة متكاملة تجمع بين المحاضرات والمهام التفاعلية
+          والسكاشن والامتحانات الإلكترونية في مكان واحد.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="dashboard.html" id="startLearningBtn">
+            ابدأ التعلم الآن
+            <span class="btn-arrow">←</span>
+          </a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">محاضرات</span>
+          <span class="badge">سكاشن</span>
+          <span class="badge">مهام</span>
+          <span class="badge">امتحانات</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+  <div class="footer-logo">
+    <div class="brand-icon"><i class="fas fa-flask" style="color:#fff;font-size:.85rem"></i></div>
+    <span>المنصة الذكية - كلية العلوم</span>
+  </div>
+
+  <div class="footer-team">
+    <span class="team-badge"><i class="fas fa-user ms-1"></i> أحمد علي</span>
+    <span class="team-badge"><i class="fas fa-user ms-1"></i> حبيبة وليد</span>
+    <span class="team-badge"><i class="fas fa-user ms-1"></i> يوسف ناصر</span>
+    <span class="team-badge"><i class="fas fa-user ms-1"></i> أحمد طارق</span>
+    <span class="team-badge"><i class="fas fa-user ms-1"></i> عبدالله أبو عمرة</span>
+    <span class="team-badge"><i class="fas fa-user ms-1"></i> خلود شاهين</span>
+    <span class="team-badge"><i class="fas fa-user ms-1"></i> بسملة حسن</span>
+  </div>
+
+  <hr class="footer-divider"/>
+
+  <p class="footer-copy">
+    &copy; <span id="footerYear"></span> جميع الحقوق محفوظة &mdash;
+    <span>المنصة الذكية &bull; كلية العلوم &bull; جامعة السويس</span>
+  </p>
+</footer>
+
+  <!-- Session data for JS -->
+  <script>
+    window.APP = {
+      isLoggedIn: true,
+      isAdmin:    false,
+      userGrade:  0,
+      userName:   "",
+      userCode:   "",
+      roleLabel:  ""
+    };
+  </script>
+
+  <script src="js/nav.js"></script>
+  <script src="footer.js"></script>
+  <script src="js/main (1).js"></script>
+
+</body>
+</html>

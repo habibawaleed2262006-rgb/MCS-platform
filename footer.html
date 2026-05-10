@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Footer</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #0a1a2f;
+        }
+
+        .custom-footer {
+            background: linear-gradient(to top, #081424, #0c1f3f);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .footer-title {
+            font-size: 18px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .footer-users {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .user-pill {
+            background-color: #0f2a4d;
+            border-radius: 20px;
+            padding: 6px 12px;
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            border: 1px solid #1f4d8f;
+        }
+
+        .user-pill i {
+            font-size: 12px;
+        }
+
+        .copyright {
+            font-size: 12px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Footer -->
+<footer class="custom-footer">
+
+    <div class="footer-title">
+        المنصة الذكية - كلية العلوم
+    </div>
+
+    <div class="footer-users" id="usersContainer">
+        <!-- Users injected by JS -->
+    </div>
+
+    <div class="copyright">
+        © 2026 جميع الحقوق محفوظة - المنصة الذكية - كلية العلوم - جامعة السويس
+    </div>
+
+</footer>
+
+<!-- Bootstrap + Icons -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<script>
+    const users = [
+        "أحمد علي",
+        "حبيبة وليد",
+        "يوسف ناصر",
+        "أحمد طارق",
+        "عبدالله أبو عمرة",
+        "خلود شاهين",
+        "بسمله حسن"
+    ];
+
+    const container = document.getElementById("usersContainer");
+
+    users.forEach(user => {
+        const div = document.createElement("div");
+        div.className = "user-pill";
+        div.innerHTML = `<i class="bi bi-person-fill"></i> ${user}`;
+        container.appendChild(div);
+    });
+</script>
+
+</body>
+</html>
